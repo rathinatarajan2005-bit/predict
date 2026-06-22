@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Love Compatibility Predictor ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>❤️ Love Compatibility Predictor ❤️</h1>
+
+    <div id="details">
+
+        <h2>Step 1 : Basic Details</h2>
+
+        <label>Your Name</label>
+        <input type="text" id="yourName" placeholder="Enter your name">
+
+        <label>Your Gender</label>
+        <select id="yourGender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Partner Name</label>
+        <input type="text" id="partnerName" placeholder="Enter partner name">
+
+        <label>Partner Gender</label>
+        <select id="partnerGender">
+            <option>Female</option>
+            <option>Male</option>
+        </select>
+
+        <button onclick="showQuestions()">Next ❤️</button>
+
+    </div>
+
+    <div id="quiz" style="display:none;">
+        <h2>Answer All Questions</h2>
+
+        <form id="questionForm"></form>
+
+        <button onclick="calculateScore()">Predict ❤️</button>
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
